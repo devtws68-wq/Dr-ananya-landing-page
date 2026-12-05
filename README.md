@@ -1,21 +1,12 @@
-# Dr. Ananya Sharma — Dietitian landing page
+# Dr. Ananya Sharma Landing Page
 
-A responsive, premium-style landing page for a fictional clinical dietitian brand. The existing repository contains an exported/static site (there is no Next.js source tree or package manifest), so this page is implemented in the existing static entry point and uses the repository's static-site deployment setup.
+This repository hosts a static, responsive dietitian landing page for Dr. Ananya Sharma.
 
-## Preview / deployment
+GitHub Pages serves `index.html` from the repository root.
 
-Open `index.html` locally or deploy the repository using the existing Vercel configuration. The design uses remote Google Fonts and Unsplash images.
+## Editable details
 
-## Edit contact and social links
-
-Update `assets/contact-config.js` before publishing:
-
-- `phoneDisplay`, `phoneDial`, and `whatsappNumber`
-- `email`
-- `facebookUrl` and `instagramUrl`
-
-The enquiry form validates all required fields in the browser and opens WhatsApp with the submitted details; it does not store or send form data to a backend. Update the sample placeholder details before accepting real enquiries.
-
-## Content to personalize
-
-Replace the qualification/experience placeholder, sample testimonial copy, sample contact number, and social links with verified, client-approved information. The page makes no health outcome guarantees.
+- Phone and WhatsApp: `+91 85350 67778`
+- Location: Mayur Vihar, Delhi
+- Replace sample Facebook and Instagram links before publishing
+- Replace sample email and testimonials with client-approved details
