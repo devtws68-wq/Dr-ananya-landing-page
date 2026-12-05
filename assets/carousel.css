@@ -13,6 +13,7 @@
   scroll-snap-type: x mandatory;
   scrollbar-width: none;
   padding: 4px 0 18px;
+  overscroll-behavior-inline: contain;
 }
 
 .nutrition-service-carousel .nutrition-service-grid::-webkit-scrollbar {
@@ -24,6 +25,25 @@
   scroll-snap-align: start;
 }
 
+/* Improve readability across all service cards without changing their design. */
+.nutrition-service-carousel .nutrition-service-card h3,
+.nutrition-service-carousel .nutrition-service-card h4 {
+  font-size: clamp(1.25rem, 1.6vw, 1.55rem);
+  line-height: 1.3;
+}
+
+.nutrition-service-carousel .nutrition-service-card p {
+  font-size: clamp(1rem, 1.15vw, 1.125rem);
+  line-height: 1.65;
+}
+
+.nutrition-service-carousel .nutrition-service-card a,
+.nutrition-service-carousel .nutrition-service-card .focus,
+.nutrition-service-carousel .nutrition-service-card .eyebrow {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
 .nutrition-carousel-controls {
   display: flex;
   align-items: center;
@@ -33,22 +53,28 @@
 }
 
 .nutrition-carousel-button {
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border: 1px solid #dbe2d2;
   border-radius: 50%;
   background: #fff;
   color: #4d7048;
   cursor: pointer;
-  font-size: 20px;
+  font-size: 22px;
   line-height: 1;
   transition: background .2s ease, color .2s ease, transform .2s ease;
 }
 
-.nutrition-carousel-button:hover {
+.nutrition-carousel-button:hover:not(:disabled) {
   background: #4d7048;
   color: #fff;
   transform: translateY(-2px);
+}
+
+.nutrition-carousel-button:focus-visible,
+.nutrition-carousel-dot:focus-visible {
+  outline: 3px solid #87a77b;
+  outline-offset: 3px;
 }
 
 .nutrition-carousel-button:disabled {
@@ -64,8 +90,8 @@
 }
 
 .nutrition-carousel-dot {
-  width: 7px;
-  height: 7px;
+  width: 8px;
+  height: 8px;
   padding: 0;
   border: 0;
   border-radius: 50%;
@@ -88,6 +114,27 @@
 
 @media (max-width: 620px) {
   .nutrition-service-carousel .nutrition-service-grid {
-    grid-auto-columns: 86%;
+    grid-auto-columns: 90%;
+    padding-bottom: 16px;
+  }
+
+  .nutrition-service-carousel .nutrition-service-card h3,
+  .nutrition-service-carousel .nutrition-service-card h4 {
+    font-size: 1.4rem;
+  }
+
+  .nutrition-service-carousel .nutrition-service-card p {
+    font-size: 1.05rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nutrition-service-carousel .nutrition-service-grid {
+    scroll-behavior: auto;
+  }
+
+  .nutrition-carousel-button,
+  .nutrition-carousel-dot {
+    transition: none;
   }
 }
