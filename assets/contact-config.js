@@ -1,10 +1,13 @@
 /* EDIT THIS FILE to add the real contact and social profile details. Keep phone digits in international format without spaces. */
 window.DIETITIAN_CONTACT = {
-  phoneDisplay: "+91 98765 43210",       // sample placeholder — replace before publishing
-  phoneDial: "+919876543210",            // tel: format
-  whatsappNumber: "919876543210",         // digits only, country code included
+  phoneDisplay: "+91 85350 67778",
+  phoneDial: "+918535067778",
+  whatsappNumber: "918535067778",
   whatsappMessage: "Hello Dr. Ananya, I want to book a diet consultation.",
-  email: "hello@example.com",             // editable placeholder
-  facebookUrl: "https://www.facebook.com/your-page", // replace with real profile/page
-  instagramUrl: "https://www.instagram.com/your-profile/" // replace with real profile
+  email: "hello@example.com",
+  facebookUrl: "https://www.facebook.com/your-page",
+  instagramUrl: "https://www.instagram.com/your-profile/",
+  locationName: "Mayur Vihar, Delhi",
+  mapUrl: "https://www.google.com/maps/search/?api=1&query=Mayur+Vihar+Delhi",
+  mapEmbedUrl: "https://www.google.com/maps?q=Mayur%20Vihar%20Delhi&z=13&output=embed"
 };
