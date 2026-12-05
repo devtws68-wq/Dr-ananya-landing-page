@@ -1,0 +1,592 @@
+:root {
+  --nc-green: #607a5b;
+  --nc-green-dark: #19382d;
+  --nc-cream: #f5f2e9;
+  --nc-ink: #20352c;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: #fbfaf6;
+}
+
+.nutrition-announcement,
+.nutrition-contact,
+.nutrition-testimonials {
+  background-color: var(--nc-green-dark);
+}
+
+.nutrition-hero {
+  min-height: 700px;
+  background-color: var(--nc-green-dark);
+}
+
+.nutrition-hero::after {
+  position: absolute;
+  right: max(4vw, calc((100vw - 1180px) / 2));
+  bottom: 12%;
+  width: clamp(90px, 13vw, 190px);
+  aspect-ratio: 1;
+  border: 1px solid rgb(245 242 233 / 44%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 18px rgb(245 242 233 / 8%), 0 0 0 38px rgb(245 242 233 / 5%);
+  content: "";
+  pointer-events: none;
+  animation: nutrition-orbit 8s ease-in-out infinite;
+}
+
+.nutrition-hero-image {
+  object-position: center 38%;
+}
+
+.nutrition-cover-image {
+  object-fit: cover;
+}
+
+.nutrition-about-image .nutrition-cover-image {
+  object-position: center 35%;
+}
+
+.nutrition-why-image .nutrition-cover-image {
+  object-position: center;
+}
+
+.nutrition-vsl-player > .nutrition-cover-image {
+  animation: nutrition-photo-breathe 22s ease-in-out infinite alternate;
+}
+
+.nutrition-vsl-player.is-playing > .nutrition-cover-image {
+  animation: none;
+}
+
+.nutrition-hero h1 {
+  max-width: 760px;
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 1.06;
+  letter-spacing: -0.055em;
+}
+
+.nutrition-section {
+  scroll-margin-top: 88px;
+}
+
+.nutrition-about,
+.nutrition-services,
+.nutrition-enquiry {
+  background-color: #fbfaf6;
+}
+
+.nutrition-about-copy,
+.nutrition-section-heading,
+.nutrition-why-copy {
+  color: var(--nc-ink);
+}
+
+.nutrition-profile-credentials {
+  display: grid;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.nutrition-profile-credential {
+  padding: 16px 18px;
+  border: 1px solid #e6e8df;
+  background: #fff;
+}
+
+.nutrition-profile-credential strong,
+.nutrition-profile-credential span {
+  display: block;
+}
+
+.nutrition-profile-credential strong {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+  color: var(--nc-green-dark);
+  font-size: 13px;
+}
+
+.nutrition-profile-credential strong small {
+  color: #9a7652;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.nutrition-profile-credential span {
+  margin-top: 6px;
+  color: #788176;
+  font-size: 12px;
+}
+
+.nutrition-profile-credential strong + span {
+  margin-top: 8px;
+}
+
+.nutrition-process {
+  background: var(--nc-cream);
+}
+
+.nutrition-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 36px;
+}
+
+.nutrition-process-card {
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid #e5e7dc;
+  background: #fff;
+  transition: transform 260ms ease, box-shadow 260ms ease, border-color 260ms ease;
+}
+
+.nutrition-process-card:hover {
+  transform: translateY(-7px);
+  border-color: #c9d4bf;
+  box-shadow: 0 14px 30px rgb(25 56 45 / 9%);
+}
+
+.nutrition-process-number {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  margin-bottom: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8ede2;
+  color: var(--nc-green-dark);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.nutrition-process-card h3 {
+  margin: 0 0 8px;
+  color: var(--nc-ink);
+  font-size: 17px;
+}
+
+.nutrition-process-card p {
+  margin: 0;
+  color: #748075;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.nutrition-vsl-copy > p:not(.nutrition-vsl-note),
+.nutrition-about-copy > p:not(.nutrition-lead),
+.nutrition-section-heading > p,
+.nutrition-why-copy > p,
+.nutrition-service-card > p,
+.nutrition-process-card p {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.nutrition-vsl-duration,
+.nutrition-vsl-note,
+.nutrition-hero-note,
+.nutrition-image-caption,
+.nutrition-photo-note,
+.nutrition-form-privacy,
+.nutrition-form-status {
+  font-size: 12px;
+}
+
+.nutrition-eyebrow {
+  font-size: 11px;
+}
+
+.nutrition-vsl-copy h2,
+.nutrition-about-copy h2,
+.nutrition-section-heading h2,
+.nutrition-enquiry-copy h2,
+.nutrition-why-copy h2 {
+  font-size: clamp(36px, 4.5vw, 52px);
+}
+
+.nutrition-service-card h3 {
+  font-size: 19px;
+}
+
+.nutrition-testimonial blockquote {
+  font-size: 15px;
+}
+
+.nutrition-testimonial strong,
+.nutrition-testimonial cite {
+  font-size: 13px;
+}
+
+.nutrition-form label {
+  font-size: 13px;
+}
+
+.nutrition-form input,
+.nutrition-form select,
+.nutrition-form textarea {
+  min-height: 48px;
+  font-size: 14px;
+}
+
+.nutrition-button,
+.nutrition-nav-cta,
+.nutrition-main-nav > a {
+  font-size: 13px;
+}
+
+.nutrition-contact-detail,
+.nutrition-footer-column > a,
+.nutrition-footer-column > div {
+  font-size: 14px;
+}
+
+.nutrition-social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.nutrition-social-link,
+.nutrition-contact-detail {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: inherit;
+  text-decoration: none;
+}
+
+.nutrition-social-link {
+  padding: 10px 14px;
+  border: 1px solid rgb(255 255 255 / 24%);
+  border-radius: 999px;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.nutrition-social-link:hover {
+  transform: translateY(-2px);
+  background: rgb(255 255 255 / 12%);
+}
+
+.nutrition-social-link svg,
+.nutrition-contact-detail svg {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+}
+
+.nutrition-contact-detail {
+  margin: 10px 18px 0 0;
+}
+
+.nutrition-contact-details {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.nutrition-location-detail svg {
+  color: #d7e2c8;
+}
+
+.nutrition-map-disclosure {
+  flex: 1 1 100%;
+}
+
+.nutrition-location-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.nutrition-location-trigger svg {
+  width: 19px;
+  height: 19px;
+  flex: 0 0 auto;
+  color: #d7e2c8;
+}
+
+.nutrition-location-trigger span {
+  text-decoration: underline;
+  text-decoration-color: rgb(255 255 255 / 45%);
+  text-underline-offset: 4px;
+}
+
+.nutrition-location-trigger:hover span {
+  text-decoration-color: currentColor;
+}
+
+.nutrition-inline-map {
+  width: 100%;
+  margin-top: 12px;
+  overflow: hidden;
+  border: 1px solid rgb(255 255 255 / 24%);
+  border-radius: 12px;
+  background: #e8eee5;
+  animation: nutrition-map-in 360ms ease both;
+}
+
+.nutrition-inline-map[hidden] {
+  display: none;
+}
+
+.nutrition-inline-map iframe {
+  display: block;
+  width: 100%;
+  height: clamp(280px, 42vw, 430px);
+  border: 0;
+}
+
+.nutrition-footer-column .nutrition-map-disclosure {
+  margin-top: 8px;
+}
+
+.nutrition-footer-column .nutrition-inline-map iframe {
+  height: 300px;
+}
+
+.nutrition-testimonial {
+  border-radius: 3px 22px 3px 22px;
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.nutrition-testimonial:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 34px rgb(0 0 0 / 14%);
+}
+
+.nutrition-testimonial blockquote {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.nutrition-demo-disclaimer {
+  color: rgb(255 255 255 / 72%);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.nutrition-testimonial figcaption strong {
+  font-size: 14px;
+}
+
+.nutrition-testimonial figcaption small {
+  font-size: 12px;
+}
+
+.nutrition-vsl-transcript {
+  margin-top: 24px;
+  padding: 22px 24px;
+  border-left: 4px solid #718763;
+  border-radius: 0 16px 16px 0;
+  background: linear-gradient(135deg, #f3f5e9, #fbf8ee);
+  box-shadow: 0 12px 30px rgb(25 56 45 / 7%);
+}
+
+.nutrition-vsl-transcript > span {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 10px;
+  border-radius: 999px;
+  color: #405b3e;
+  background: #e3eadb;
+  font-size: 11px;
+}
+
+.nutrition-vsl-transcript p {
+  margin-top: 13px;
+  color: #334b3a;
+  font-size: 16px;
+  line-height: 1.95;
+}
+
+.nutrition-profile-credential,
+.nutrition-service-card,
+.nutrition-form-panel {
+  border-radius: 4px 20px 4px 20px;
+}
+
+.nutrition-service-card {
+  transition: transform 260ms ease, box-shadow 260ms ease;
+}
+
+.nutrition-service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgb(25 56 45 / 11%);
+}
+
+.nutrition-footer-socials .nutrition-social-link {
+  width: 42px;
+  height: 42px;
+  justify-content: center;
+  padding: 10px;
+  overflow: hidden;
+  font-size: 0;
+}
+
+.nutrition-footer-socials .nutrition-social-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+.nutrition-motion-ready .nutrition-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition:
+    opacity 650ms ease var(--nutrition-reveal-delay, 0ms),
+    transform 650ms cubic-bezier(0.2, 0.7, 0.2, 1) var(--nutrition-reveal-delay, 0ms);
+}
+
+.nutrition-motion-ready .nutrition-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nutrition-about .nutrition-cover-image,
+.nutrition-vsl .nutrition-cover-image,
+.nutrition-why .nutrition-cover-image {
+  transition: transform 850ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.nutrition-about .nutrition-cover-image:hover,
+.nutrition-vsl .nutrition-cover-image:hover,
+.nutrition-why .nutrition-cover-image:hover {
+  transform: scale(1.035);
+}
+
+@keyframes nutrition-orbit {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate3d(0, -16px, 0) scale(1.035);
+  }
+}
+
+.nutrition-contact-detail {
+  margin: 10px 18px 0 0;
+  color: inherit;
+  font-size: 13px;
+}
+
+.nutrition-contact-detail[href^="https://wa.me"] svg {
+  color: #25d366;
+}
+
+.nutrition-footer-socials {
+  margin: 0 0 24px;
+}
+
+.nutrition-footer-socials .nutrition-social-link {
+  color: #fff;
+}
+
+.nutrition-floating-actions a[href^="https://wa.me"] {
+  background: #25d366;
+}
+
+.nutrition-floating-actions a[href^="https://wa.me"]:hover {
+  background: #1ebd5a;
+}
+
+.nutrition-form input:focus,
+.nutrition-form select:focus,
+.nutrition-form textarea:focus {
+  border-color: var(--nc-green);
+  box-shadow: 0 0 0 3px rgb(96 122 91 / 14%);
+  outline: none;
+}
+
+@keyframes nutrition-photo-breathe {
+  from {
+    transform: scale(1.015);
+  }
+
+  @keyframes nutrition-map-in {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@media (max-width: 760px) {
+  .nutrition-hero {
+    min-height: 620px;
+  }
+
+  .nutrition-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .nutrition-vsl-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .nutrition-vsl-player {
+    min-height: 360px;
+  }
+}
+
+@media (max-width: 480px) {
+  .nutrition-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .nutrition-vsl-player {
+    min-height: 300px;
+  }
+
+  .nutrition-vsl-copy > p:not(.nutrition-vsl-note),
+  .nutrition-about-copy > p:not(.nutrition-lead),
+  .nutrition-section-heading > p,
+  .nutrition-why-copy > p,
+  .nutrition-service-card > p,
+  .nutrition-process-card p {
+    font-size: 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

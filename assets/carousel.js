@@ -91,3 +91,8 @@
     initializeCarousel();
   }
 })();
+
+const landingEnhancements = document.createElement('script');
+landingEnhancements.type = 'module';
+landingEnhancements.src = '/assets/landing-enhancements.js';
+document.body.appendChild(landingEnhancements);
