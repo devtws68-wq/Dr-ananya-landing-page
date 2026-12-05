@@ -1,0 +1,93 @@
+.nutrition-service-carousel {
+  position: relative;
+  min-width: 0;
+}
+
+.nutrition-service-carousel .nutrition-service-grid {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 34px) / 3);
+  grid-template-columns: none;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  padding: 4px 0 18px;
+}
+
+.nutrition-service-carousel .nutrition-service-grid::-webkit-scrollbar {
+  display: none;
+}
+
+.nutrition-service-carousel .nutrition-service-card {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.nutrition-carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.nutrition-carousel-button {
+  width: 42px;
+  height: 42px;
+  border: 1px solid #dbe2d2;
+  border-radius: 50%;
+  background: #fff;
+  color: #4d7048;
+  cursor: pointer;
+  font-size: 20px;
+  line-height: 1;
+  transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.nutrition-carousel-button:hover {
+  background: #4d7048;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.nutrition-carousel-button:disabled {
+  opacity: .35;
+  cursor: default;
+  transform: none;
+}
+
+.nutrition-carousel-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.nutrition-carousel-dot {
+  width: 7px;
+  height: 7px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #bcc8b4;
+  cursor: pointer;
+  transition: width .2s ease, background .2s ease;
+}
+
+.nutrition-carousel-dot.is-active {
+  width: 22px;
+  border-radius: 999px;
+  background: #4d7048;
+}
+
+@media (max-width: 900px) {
+  .nutrition-service-carousel .nutrition-service-grid {
+    grid-auto-columns: calc((100% - 17px) / 2);
+  }
+}
+
+@media (max-width: 620px) {
+  .nutrition-service-carousel .nutrition-service-grid {
+    grid-auto-columns: 86%;
+  }
+}
